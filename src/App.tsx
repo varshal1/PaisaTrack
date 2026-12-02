@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { CheckCircle2, Wallet, X } from 'lucide-react';
 import { AuthScreen } from './components/Auth/AuthScreen';
 import { BudgetsView } from './components/Budgets/BudgetsView';
@@ -144,6 +145,7 @@ export function App() {
   return (
     <FinanceProvider>
       <AppShell />
+      <Analytics />
     </FinanceProvider>
   );
 }
