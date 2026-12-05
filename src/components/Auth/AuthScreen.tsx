@@ -2,14 +2,11 @@ import React, { useState } from 'react';
 import {
   ArrowRight,
   CheckCircle2,
-  Cloud,
-  Database,
   Eye,
   EyeOff,
   Lock,
   Mail,
   Moon,
-  ShieldCheck,
   Sparkles,
   Sun,
   TrendingUp,
@@ -179,41 +176,6 @@ export const AuthScreen: React.FC = () => {
                   <div className="h-full w-[78%] rounded-full bg-gradient-to-r from-emerald-400 to-teal-300" />
                 </div>
               </div>
-            </div>
-          </div>
-
-          {/* Two Redesigned Feature Cards */}
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            {/* Card 1 — Your Money, Your Privacy */}
-            <div className="group rounded-2xl border border-slate-200/90 bg-white/95 p-5 shadow-card backdrop-blur-xl transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-emerald-400/60 hover:shadow-card-hover dark:border-slate-800/90 dark:bg-slate-900/85 dark:hover:border-emerald-500/40">
-              <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500/15 to-teal-500/20 text-emerald-600 ring-1 ring-emerald-500/20 transition-transform duration-300 group-hover:scale-110 dark:text-emerald-400">
-                  <ShieldCheck className="h-5 w-5" />
-                </div>
-                <h2 className="font-display text-sm font-bold text-slate-900 dark:text-white">
-                  Your Money, Your Privacy
-                </h2>
-              </div>
-              <p className="mt-3 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-                Your financial data stays yours. Secure authentication and isolated accounts keep
-                everything private.
-              </p>
-            </div>
-
-            {/* Card 2 — Always in Sync */}
-            <div className="group rounded-2xl border border-slate-200/90 bg-white/95 p-5 shadow-card backdrop-blur-xl transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-emerald-400/60 hover:shadow-card-hover dark:border-slate-800/90 dark:bg-slate-900/85 dark:hover:border-emerald-500/40">
-              <div className="flex items-center gap-3">
-                <div className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-slate-900 to-emerald-800 text-emerald-300 ring-1 ring-emerald-500/25 transition-transform duration-300 group-hover:scale-110 dark:from-emerald-500/20 dark:to-teal-500/20 dark:text-emerald-300">
-                  <Database className="h-4 w-4" />
-                  <Cloud className="absolute -right-1 -top-1 h-3.5 w-3.5 rounded-full bg-white p-0.5 text-emerald-600 shadow-sm dark:bg-slate-900 dark:text-emerald-400" />
-                </div>
-                <h2 className="font-display text-sm font-bold text-slate-900 dark:text-white">
-                  Always in Sync
-                </h2>
-              </div>
-              <p className="mt-3 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-                Your transactions stay synced securely across your devices with Supabase PostgreSQL.
-              </p>
             </div>
           </div>
         </div>
